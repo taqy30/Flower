@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Growing Flower Love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <button id="clickBtn" class="click-btn">I have something for you,<br>Click me!</button>
+        
+        <div id="flowerContainer" class="flower-container hidden">
+            <!-- Batang Rambat -->
+            <svg class="vine-svg" viewBox="0 0 1000 600" preserveAspectRatio="xMidYMid meet">
+                <path class="vine-path vine-1" d="M 500,600 Q 400,500 380,400 T 350,250 T 320,150" 
+                      stroke="#2E7D32" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="600" stroke-dashoffset="600"/>
+                <path class="vine-path vine-2" d="M 500,600 Q 600,500 620,400 T 650,250 T 680,150" 
+                      stroke="#2E7D32" stroke-width="14" fill="none" stroke-linecap="round" stroke-dasharray="600" stroke-dashoffset="600"/>
+                <path class="vine-path vine-3" d="M 500,600 Q 500,500 500,400 T 500,250 T 500,120" 
+                      stroke="#388E3C" stroke-width="16" fill="none" stroke-linecap="round" stroke-dasharray="600" stroke-dashoffset="600"/>
+                <path class="vine-path vine-4" d="M 500,600 Q 350,550 320,480 T 280,380" 
+                      stroke="#2E7D32" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/>
+                <path class="vine-path vine-5" d="M 500,600 Q 650,550 680,480 T 720,380" 
+                      stroke="#2E7D32" stroke-width="12" fill="none" stroke-linecap="round" stroke-dasharray="400" stroke-dashoffset="400"/>
+            </svg>
+
+            <!-- BUNGA TIPE 1: 5 Kelopak (Sakura Style) -->
+            <div class="flower type-5 f1 color-pink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f2 color-lightpink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f3 color-white">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <!-- BUNGA TIPE 2: 6 Kelopak (Rose Style) -->
+            <div class="flower type-6 f4 color-red">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f5 color-hotpink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f6 color-purple">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f7 color-coral">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <!-- BUNGA TIPE 3: 8 Kelopak (Daisy Style) -->
+            <div class="flower type-8 f8 color-yellow">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f9 color-deeppink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f10 color-lavender">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f11 color-orange">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <!-- BUNGA TIPE 4: 12 Kelopak (Sunflower Style) -->
+            <div class="flower type-12 f12 color-goldyellow">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div><div class="petal p9"></div>
+                <div class="petal p10"></div><div class="petal p11"></div><div class="petal p12"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-12 f13 color-amber">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div><div class="petal p9"></div>
+                <div class="petal p10"></div><div class="petal p11"></div><div class="petal p12"></div>
+                <div class="center"></div>
+            </div>
+
+            <!-- Lebih Banyak Bunga (Mix Type) -->
+            <div class="flower type-5 f14 color-peach">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f15 color-magenta">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f16 color-babypink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f17 color-salmon">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f18 color-crimson">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f19 color-cream">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-12 f20 color-lightyellow">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div><div class="petal p9"></div>
+                <div class="petal p10"></div><div class="petal p11"></div><div class="petal p12"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f21 color-violet">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f22 color-rose">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f23 color-pink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f24 color-whitepink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f25 color-orchid">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f26 color-orange">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-12 f27 color-goldyellow">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div><div class="petal p9"></div>
+                <div class="petal p10"></div><div class="petal p11"></div><div class="petal p12"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f28 color-coral">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f29 color-hotpink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f30 color-lavender">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f31 color-peach">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-6 f32 color-pink">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-8 f33 color-salmon">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-12 f34 color-amber">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div><div class="petal p6"></div>
+                <div class="petal p7"></div><div class="petal p8"></div><div class="petal p9"></div>
+                <div class="petal p10"></div><div class="petal p11"></div><div class="petal p12"></div>
+                <div class="center"></div>
+            </div>
+
+            <div class="flower type-5 f35 color-white">
+                <div class="petal p1"></div><div class="petal p2"></div><div class="petal p3"></div>
+                <div class="petal p4"></div><div class="petal p5"></div>
+                <div class="center"></div>
+            </div>
+
+            <!-- Daun-daun (20 daun) -->
+            <div class="leaf l1"></div><div class="leaf l2"></div><div class="leaf l3"></div><div class="leaf l4"></div>
+            <div class="leaf l5"></div><div class="leaf l6"></div><div class="leaf l7"></div><div class="leaf l8"></div>
+            <div class="leaf l9"></div><div class="leaf l10"></div><div class="leaf l11"></div><div class="leaf l12"></div>
+            <div class="leaf l13"></div><div class="leaf l14"></div><div class="leaf l15"></div><div class="leaf l16"></div>
+            <div class="leaf l17"></div><div class="leaf l18"></div><div class="leaf l19"></div><div class="leaf l20"></div>
+
+            <!-- Love Hearts (25 hearts) -->
+            <div class="heart h1">❤️</div><div class="heart h2">💕</div><div class="heart h3">💖</div>
+            <div class="heart h4">❤️</div><div class="heart h5">💗</div><div class="heart h6">💕</div>
+            <div class="heart h7">💖</div><div class="heart h8">❤️</div><div class="heart h9">💗</div>
+            <div class="heart h10">💕</div><div class="heart h11">❤️</div><div class="heart h12">💖</div>
+            <div class="heart h13">💗</div><div class="heart h14">💕</div><div class="heart h15">❤️</div>
+            <div class="heart h16">💖</div><div class="heart h17">💗</div><div class="heart h18">💕</div>
+            <div class="heart h19">❤️</div><div class="heart h20">💖</div><div class="heart h21">💗</div>
+            <div class="heart h22">💕</div><div class="heart h23">❤️</div><div class="heart h24">💖</div>
+            <div class="heart h25">💗</div>
+
+            <!-- Pesan -->
+            <div class="message">For You</div>
+            
+            <!-- Sparkles (12 sparkles) -->
+            <div class="sparkle s1">✨</div><div class="sparkle s2">✨</div><div class="sparkle s3">✨</div>
+            <div class="sparkle s4">✨</div><div class="sparkle s5">✨</div><div class="sparkle s6">✨</div>
+            <div class="sparkle s7">✨</div><div class="sparkle s8">✨</div><div class="sparkle s9">✨</div>
+            <div class="sparkle s10">✨</div><div class="sparkle s11">✨</div><div class="sparkle s12">✨</div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
